@@ -99,7 +99,7 @@ public class NasQueueTimeMetrics implements QueueTimeMetrics {
     }
 
     private String fullDestination(String qsResultsDestination) {
-        File tmpDir = new File("/tmp", System.getenv("USER"));
+        File tmpDir = new File("/tmp", System.getProperty("user.name", "unknown"));
         tmpDir.mkdirs();
         return new File(tmpDir, qsResultsDestination).getAbsolutePath();
     }

@@ -33,7 +33,7 @@ public class MatlabSubtaskExecutorTest {
     private File subtaskDir;
     private File buildDir;
     private File binDir;
-    private String user = System.getenv("USER");
+    private String user = System.getProperty("user.name", "unknown");
     private SubtaskMaster subtaskMaster = Mockito.mock(SubtaskMaster.class);
 
     public ZiggyDirectoryRule directoryRule = new ZiggyDirectoryRule();
